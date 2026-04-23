@@ -20,6 +20,16 @@
 <!-- Add header semantic tag -->
 <!-- Add main heading -->
 <!-- Make "Rockstar Games" bold -->
+ <header>
+    <h1>Grand Theft Auto VI</h1>
+    <p>
+        The next generation open-world crime game by
+        <b>Rockstar Games</b>
+    </p>
+
+ </header>
+
+    
 
 Grand Theft Auto VI
 
@@ -30,7 +40,24 @@ The next generation open-world crime game by Rockstar Games.
 <!-- Wrap each item in a link -->
 <!-- Add id links pointing to sections -->
 
-Navigation
+
+<nav>
+    <!-- Add unordered list -->
+    <ul>
+    <li>
+        <!--internal(another section on the same page 
+        external(link to a different page))-->
+        <a href="#about">About Gta 6</a>
+        </li>  <!--list item -->
+     <li>
+        <a href="#features">Features</a>
+        </li>  <!--list item-->
+      <li>
+        <a href="#characters">Characters</a>
+        </li>  <!--list item-->
+       <li><a href="https://www.rockstargames.com/games/VI" target="blank">Official Page</a></li>  <!--list item-->
+    </ul>
+</nav>
 
 About GTA 6
 
@@ -39,6 +66,15 @@ Features
 Characters
 
 <!-- Add main semantic tag -->
+<main>
+    <section id="about" name="about">
+        <h2>About the Game</h2>
+        <p>
+            GTA 6 is expected to take players back to Vice City with a massive open world, new characters, and improved gameplay mechanics.
+            <b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new characters, and improved gameplay mechanics.
+        </p>
+
+       </section>  
 
 <!-- Add section with id="about" -->
 <!-- Add section heading -->
@@ -49,9 +85,27 @@ Characters
 
 About the Game
 
-GTA 6 is expected to take players back to Vice City with a massive open world, new characters, and improved gameplay mechanics.
+<section id="features" name="features">
+    <h2>Expected Features</h2>
 
-This paragraph includes an example of an attribute (tooltip text).
+    <h4>Gameplay Features</h4>
+    <ul>
+        <li>Open world exploration</li>
+        <li>Dynamic weather system</li>
+        <li>Multiple playable characters</li>
+        <li>Improved AI</li>
+    </ul>
+
+    <h4>New Improvements</h4>
+    <ol>
+        <li>Better graphics</li>
+        <li>Larger map</li>
+        <li>Realistic NPC behavior</li>
+        <li>Enhanced vehicles</li>
+    </ol>
+</section>
+
+
 
 <!-- Add section with id="features" -->
 <!-- Add subsection headings -->
@@ -88,17 +142,23 @@ Enhanced vehicles
 <!-- Make "first female protagonists" bold -->
 <!-- Make "Bonnie and Clyde" italic -->
 
-Main Characters
 
-Lucia
+<section id="characters" name="characters">
+    <h2>Main Characters</h2>
 
-Lucia is one of the first female protagonists in GTA history. She is known for her bold personality and criminal background.
-
-
-Jason
-
-Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventures.
-
+    <article>
+        <h5>Lucia</h5>
+        <p>Lucia is one of the 
+            <b>first   female protagonists</b> in GTA history. She is known for her bold personality and criminal background.
+        </p>
+    </article>
+    <article>
+        <h5>Jason</h5>
+        <p>Jason partners with Lucia in a story inspired by 
+            <i>Bonnie and Clyde</i>-style adventures.
+        </p>   
+    </article>
+</section>
 <!-- Add section for image -->
 <!-- Add image tag below -->
 <!-- Use src attribute -->
@@ -108,10 +168,17 @@ Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventur
 Game Preview
 
 GTA 6 Logo image
+<section id="logo">
+    <img src="https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_01_With_Logos_landscape.8596f77a.jpg&w=3840&q=75" alt="GTA 6 Logo" width="50%">
+</section>
 
 <!-- Close main semantic tag -->
-
+</main>
 <!-- Add footer semantic tag -->
+ <footer>
+    <hr>
+    <p>© 2026 GTA 6 Fan Page | Created for HTML Learning</p>   
+ </footer>
 <!-- Wrap content in paragraph -->
 <!-- Add horizontal rule above footer -->
 
