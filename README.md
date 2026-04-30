@@ -26,13 +26,13 @@ php/
     <tr>
       <td><b>I am a car enthusiast and I have a zest for speed</b></td>
       <td width="50%" rowspan="4">
-        <img alt="Photo" src="assets/images/REPLACE_WITH_IMAGE_NAME.EXT" />
+        <img alt="C:\Users\tevin\OneDrive\Pictures\WhatsApp Image 2025-07-29 at 14.13.40_7a574e00.JPG 2.JPG" src="assets/images/REPLACE_WITH_IMAGE_NAME.EXT" />
       </td>
     </tr>
     <tr>
       <td>
         <ul>
-          <li>TEVIN)</li>
+          <li>TEVIN</li>
           <li>223000</li>
           <li>ger.william@strathmore.edu</li>
         </ul>
