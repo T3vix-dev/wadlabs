@@ -5,3 +5,10 @@
 3. Ensure your site has at least three HTML pages (For example a Cat adoption website can have a home page, adoption page, registration page, contact us etc). Try and be creative as possible using HTML, you are encouraged to draw out a sketch before starting.
 4. Ensure the pages are linked together with one another in a way that makes it easy to navigate between the pages.
 5. All relevant HTML elements should be used but not necessarily on all the pages.
+
+<!-- Simple informational car website-->
+<!-- Pages : 1.Home page  2. Vehicles  3. Services-->
+ <!-- linked-->
+
+ <!--Home page-->
+ <!D>

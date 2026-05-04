@@ -12,6 +12,31 @@
     <!--title element defines the title of the document, which is displayed in the browser's title bar or tab-->
     <title>GTA 6</title>
     <!--other elements that can be included in the head section, such as links to stylesheets, scripts, etc.-->
+    <!--embedded styles-->
+    <style>
+        /* an element selector*/
+        /* example h1, we are selecting all h1 elements and applying styles to them */
+        /*<h1> h1,<div> div, main,p,footer,nav,section,article,header,footer,aside,figure,figcaption*/
+        h1{
+            color:blue;
+            font-size: 48px;
+            
+        }
+        /* a class selector */
+        /* a class has many elements*/
+        .section-heading{
+            color: green;
+            
+        }
+        /* an id selector(#id starts with #) */
+        /* an id is unique to one element on the page */
+        #about{
+            background-color: aliceblue;
+
+        }
+    </style>
+    <!--an external css file-->
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
@@ -20,7 +45,7 @@
 <!-- Add header semantic tag -->
 <!-- Add main heading -->
 <!-- Make "Rockstar Games" bold -->
- <header>
+ <header style="background-color: lightcoral;">
     <h1>Grand Theft Auto VI</h1>
     <p>
         The next generation open-world crime game by
@@ -68,7 +93,7 @@ Characters
 <!-- Add main semantic tag -->
 <main>
     <section id="about" name="about">
-        <h2>About the Game</h2>
+        <h2 class="section-heading">About the Game</h2>
         <p>
             GTA 6 is expected to take players back to Vice City with a massive open world, new characters, and improved gameplay mechanics.
             <b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new characters, and improved gameplay mechanics.
@@ -86,7 +111,7 @@ Characters
 About the Game
 
 <section id="features" name="features">
-    <h2>Expected Features</h2>
+    <h2 class="section-heading">Expected Features</h2>
 
     <h4>Gameplay Features</h4>
     <ul>
@@ -144,7 +169,7 @@ Enhanced vehicles
 
 
 <section id="characters" name="characters">
-    <h2>Main Characters</h2>
+    <h2 class="section-heading">Main Characters</h2>
 
     <article>
         <h5>Lucia</h5>
