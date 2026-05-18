@@ -17,7 +17,7 @@ Variables defined here become available everywhere in the stylesheet.
 */
 
 h1{
-    color: #ff9f43;
+    color: #ff9f43; 
     background-color: #000000;
 }
 
