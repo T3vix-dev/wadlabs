@@ -15,6 +15,13 @@
 It is the highest-level element on the page.
 Variables defined here become available everywhere in the stylesheet.
 */
+
+h1{
+    color: #ff9f43;
+    background-color: #000000;
+}
+
+
 :root {
 
     /* ===============================
@@ -25,7 +32,7 @@ Variables defined here become available everywhere in the stylesheet.
     --col-bg-deep: #08131f;
 
     /* Main dark surface */
-    --col-bg-mid: #102030;
+    --col-bg-mid: #82ad2a;
 
     /* Transparent glass effect */
     --col-bg-light: rgba(16, 32, 48, 0.82);
@@ -38,26 +45,26 @@ Variables defined here become available everywhere in the stylesheet.
     --col-cyan: #00d5d8;
 
     /* Bright electric cyan */
-    --col-cyan-light: #4ff6ea;
+    --col-cyan-light: #8f4478;
 
     /* GTA VI pink/coral */
     --col-coral: #ff4f87;
 
     /* Soft neon pink */
-    --col-pink-soft: #ff9bb3;
+    --col-pink-soft: #87d0f2;
 
     /* Sunset orange */
-    --col-sunset: #ff9f43;
+    --col-sunset: #82ff43;
 
     /* Warm amber */
-    --col-amber: #ffc46b;
+    --col-amber: #694106;
 
     /* ===============================
        TEXT COLORS
        =============================== */
 
     /* Main light text */
-    --col-cream: #fff8f2;
+    --col-cream: #098a4e;
 
     /* Secondary muted text */
     --col-muted: #7ea0b3;
@@ -68,5 +75,60 @@ example usage
 using the var keyword*/
 
 body{
-    color: var(--col-coral)
+font-family: 'Instrument Sans', sans-serif;
+font-size: 16px;
+font-weight: 400;
+font-style: normal;
+background-color: var(--col-cream);
+/* shorthand */
+margin: 0;
+margin-right: 0;
+margin-left: 0;
+margin-top: 0;
+margin-bottom: 0;
+line-height: 1.7;
+}
+
+h1,h2{
+    font-family: 'Young Serif', serif;
+}
+header{
+    /* box model */
+    padding-top: 5px; 
+    padding-right:30px ;
+    padding-bottom: 20px;
+    text-align: center;
+
+    border-bottom-width:2px ;
+    border-bottom-style: solid;
+    border-bottom-color:var(--col-cyan);
+
+}
+
+
+/* various ways of selecting main heading given our html */
+/*  h1(element)
+#mainHeading(id)
+.main-heading(class)
+descendant selector(all elements within another element) */
+
+header h1{
+    color: var(--col-cyan);
+    font-size: 48px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+
+    font-size: 3.5em;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--col-coral);
+
+    margin-left: 8px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+header> b{
+    color: var(--col-amber);
+    letter-spacing: 2px;
+   font-size: 0.95em;
 }
