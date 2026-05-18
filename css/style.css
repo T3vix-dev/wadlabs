@@ -252,3 +252,13 @@ hr{
     border: 1px solid var(--col-cyan);
     
 }
+/* characters grid */
+.character-grid{
+    display: grid;
+    grid-template-columns:1fr 1 fr;
+    gap: 10px;
+}
+
+article h4{
+    border-bottom: 2px solid var(--col-coral);
+}
