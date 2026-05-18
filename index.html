@@ -16,29 +16,18 @@
     <title>GTA VI</title>
     <!-- other elements that go here-->
     <!-- styles, scripts, favicon -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="https://www.rockstargames.com/VI/favicon.ico" type="image/x-icon">
+  
+
     <!-- embedded styles -->
     <style>
-        /element selector/
-        p{
-            color: blue;
-        }
-        /class selector/
-        /id selector/
-        #about{
-            background-color: azure;
-        }
+       
     </style>
 </head>
 <!-- 6. the body (content goes here)-->
-
-
 <body>
-
     <header>
         <!-- an inline style -->
-        <h1 style="color: red;" name="title">Grand Theft Auto VI</h1>
+        <h1 id="mainHeading" class="headings" name="title">Grand Theft Auto VI</h1>
 
         The next generation open-world crime game by <b>Rockstar Games</b>.
 
@@ -103,7 +92,6 @@
         <!-- Add paragraphs -->
         <!-- Make "GTA 6" bold -->
         <!-- Make "Vice City" italic -->
-        <!-- Add title attribute to second paragraph -->
         <section id="about" name="about">
             <h2>About the Game</h2>
             <p> <b>GTA 6</b> is expected to take players back to 
@@ -118,13 +106,14 @@
         <!-- Convert second group into ordered list -->
         <section id="features">
             <h2>Expected Features</h2>
+            
             <h5>Gameplay Features</h5>
             <ul>
-                <li>Open world exploration</li>   
+                <li>Open world exploration</li> <!-- list item -->
                 <li>Dynamic weather system</li>
                 <li>Multiple playable characters</li>
                 <li>Improved AI</li>
-            </ul> <!-- unordered list (ul) bullets (...)-->
+            </ul> <!-- unordered list (ul) bullets (. . .)-->
             
             <h5>New Improvements</h5>
             <ol>
@@ -134,7 +123,7 @@
                 <li>Enhanced vehicles</li>
             </ol> <!-- ordered list (ol) 1,2,3.. -->
         </section>
-
+        
         <!-- Add section with id="characters" -->
         <!-- Use article tag for each character -->
         <!-- Add headings for names -->
@@ -143,18 +132,18 @@
         <!-- Make "Bonnie and Clyde" italic -->
         <section id="characters">
             <h2>Main Characters</h2>
-                <article>
-                    <h4>Lucia</h4>
-                    <p>Lucia is one of the first female protagonists in GTA history. She is known for her bold personality and criminal
+            <article>
+                <h4>Lucia</h4>
+                <p>Lucia is one of the first female protagonists in GTA history. She is known for her bold personality and criminal
         background.</p>
-                </article>
-                <article>
-                    <h4>Jason</h4>
-                    <p>Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventures.                       
-                    </p>
-                </article>
+            </article>
+            <article>
+                <h4>Jason</h4>
+                <p>Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventures.
+                </p>
+            </article>
         </section>
-    
+
         <!-- Add section for image -->
         <!-- Add image tag below -->
         <!-- Use src attribute -->
@@ -175,8 +164,7 @@
         <!-- Wrap content in paragraph -->
         <!-- Add horizontal rule above footer -->
         <hr>
-        <p> ©️ 2026 GTA 6 Fan Page | Created for HTML Learning</p>
-        
+        <p> © 2026 GTA 6 Fan Page | Created for HTML Learning</p>
     </footer>
 </body>
 

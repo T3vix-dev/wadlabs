@@ -132,3 +132,42 @@ header> b{
     letter-spacing: 2px;
    font-size: 0.95em;
 }
+
+
+nav{
+    margin-top: 20px;
+
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+     
+}
+
+nav ul li a{
+    color:var(--col-cyan);
+    text-decoration: none;
+    font-size: 1.1em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    padding: 8px 18px;
+border: 1px solid var(--col-cyan-light);
+border-width: 1px;
+border-style: solid;
+border-color: var(--col-cyan-light);
+border-radius: 10px;
+}
+
+
+nav ul li a :hover{
+    background-color: var(--col-cyan-light);
+    border-color: var(--col-pink-soft);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
