@@ -156,10 +156,14 @@ bbit_2b_students.forEach(function(student){
 
 //@TODO: show looping of objects
 //getting keys of objects as an array
-//console.log(bbit_2b_students.keys().toArray())
+console.log(Object.keys(student));
 
-//gettig  values of objects as an array
-//console.log(bbit_2b_students.values().toArray())
+//Object.keys(student).forEach(function(key){
+  //  console.log(key + ": " + student[key]);
+//});    
+
+//getting values of objects as an array
+console.log(Object.values(student));
 
 //getting entries of objects as an array
-//console.log(bbit_2b_students.entries().toArray())
+console.log(Object.entries(student));
