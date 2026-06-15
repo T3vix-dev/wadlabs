@@ -167,3 +167,31 @@ console.log(Object.values(student));
 
 //getting entries of objects as an array
 console.log(Object.entries(student));
+
+/* DOM - document object model (tree-like structure)
+    - The DOM is a programming interface for HTML and XML documents. It represents the page so that programs can change the document structure, style, and content. The DOM represents the document as nodes and objects; that way, programming languages can interact with the page.
+    - The Document Object Model (DOM) is a cross-platform and language-independent interface that treats an XML or HTML document as a tree structure wherein each node is an object representing a part of the document. */
+
+    console.log(document);
+
+    //elements on our page(variables)
+    const heading = document.querySelector("#mainHeading");
+    console.log(heading);
+
+
+    const previewImage = document.querySelector("img");
+    console.log(previewImage);
+
+    const aboutSection = document.getElementById("about");
+    console.log(aboutSection);
+
+    const allSections = document.querySelectorAll("section");
+    console.log(allSections);
+
+    const allNavLinks = document.querySelectorAll("nav a");
+    console.log(allNavLinks);
+
+    let aboutParagraph = document.querySelector("#about p");
+    //change the text of the about paragraph
+    aboutParagraph.textContent = "This text was changed. ";
+    aboutParagraph.style.color = "red";
