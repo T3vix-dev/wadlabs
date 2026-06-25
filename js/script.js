@@ -292,6 +292,14 @@ gtaCommentTextArea.addEventListener("input",function(e){
         let button = document.createElement("button");
         button.textContent = "Delete";
         li.textContent = wishListInputValue;
+
+        //we are going to add an event listener with the new dynamic element
+        button.addEventListener("click", event=>{
+           li.remove(); // remove the li that contains the button that was clicked
+        });
+
+
+
         li.appendChild(button);
 
         // we append the list to the ul
@@ -300,4 +308,75 @@ gtaCommentTextArea.addEventListener("input",function(e){
         wishListInput.value ="";
     }
 
+    });
+
+    //case 6b - delete items from the wish list
+    let deleteButtons = document.querySelectorAll("#wishlistItems button");
+    console.log(deleteButtons);
+
+    //loop through the buttons 
+    deleteButtons.forEach(button=>{
+        button.addEventListener("click", event=>{
+           // console.log("Delete button clicked");
+           //querySelector returns the first matching element in the document
+
+           //let first_li = document.querySelector("#wishlistItems li");
+          // first_li.remove();
+
+          button.closest("li").remove(); // remove the li that contains the button that was clicked
+
+          //button.parentElement.remove(); // remove the li that contains the button that was clicked
+
+
+
+
+        });
+    });
+
+    //case 7 - form submission
+    //show what the user typed in the input fields when the form is submitted
+    let submitButton = document.querySelector("#feedbackForm button");
+    let feedbackForm= document.querySelector("#feedbackForm");
+    let feedbackOutput = document.querySelector("#feedbackOutput");
+    feedbackForm.addEventListener("submit", event=>{
+        // prevent the form from being submitted normally
+        event.preventDefault(); 
+
+       // console.log("submit button clicked");
+       //get the values of the input fields
+       const name = document.querySelector("#fanName");//name
+       const email = document.querySelector("#fanEmail");//email
+       const message = document.querySelector("#fanMessage");//message
+
+       feedbackOutput.innerHTML = 
+       "<strong>Fan Feedback Submitted</strong><br>" +
+       "<p>Name: " + name.value + "</p>" +
+       "<p>Email: " + email.value + "</p>" +
+       "<p>Message: " + message.value + "</p>";
+
+       //clear the input fields
+       
+       name.value = "";
+       email.value = "";
+       message.value = "";
+
+       //add sucesss styles
+         feedbackOutput.classList.add("success-text");
+        
+    });
+
+
+    // Forgotten
+    let resetBtn = document.querySelector("#resetBtn");
+    resetBtn.addEventListener("click", event=>{
+        //undo the changed text
+        demoText.textContent = "Click the button to modify this text using javascript";
+        demoText.style.color = "white";
+        demoText.style.fontSize = "16px";
+
+        //undo the highlight of sections
+        //toggle will remove if present and add if not present
+        document.querySelectorAll("section").forEach(function(section){
+            section.classList.toggle("section-highlight");
+          });
     });
